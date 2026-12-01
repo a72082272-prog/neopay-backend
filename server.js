@@ -39,4 +39,4 @@ app.post("/verify-payment", (req, res) => {
   res.json({ ok: expected === razorpay_signature });
 });
 
-app.listen(process.env.PORT || 3000, () => console.log("NeoPay Backend Running"));server.js
+app.listen(process.env.PORT || 3000, () => console.log("NeoPay Backend Running"));
